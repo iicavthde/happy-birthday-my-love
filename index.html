@@ -87,3 +87,931 @@
         .hero-badge {
             background: rgba(255, 255, 255, 0.92);
             color: var(--dark-pink);
+            padding: 7px 18px;
+            border-radius: 50px;
+            font-size: 0.84rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 18px;
+            box-shadow: 0 4px 15px rgba(244, 143, 177, 0.25);
+        }
+
+        .hero h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.45rem;
+            font-weight: 700;
+            color: var(--dark-pink);
+            line-height: 1.12;
+            margin-bottom: 14px;
+        }
+
+        .hero p {
+            font-size: 0.97rem;
+            color: var(--text-main);
+            max-width: 345px;
+            margin-bottom: 24px;
+        }
+
+        /* Мобильный счетчик времени */
+        .timer-container {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 18px 16px;
+            border-radius: 22px;
+            box-shadow: 0 10px 25px rgba(173, 20, 87, 0.12);
+            width: 100%;
+            max-width: 380px;
+            margin-bottom: 26px;
+        }
+
+        .timer-title {
+            font-size: 0.74rem;
+            text-transform: uppercase;
+            letter-spacing: 1.2px;
+            color: var(--text-light);
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .timer-row-top {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        .timer-row-bottom {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+        }
+
+        .timer-box {
+            background: var(--soft-pink);
+            padding: 10px 4px;
+            border-radius: 14px;
+        }
+
+        .timer-num {
+            display: block;
+            font-size: 1.55rem;
+            font-weight: 600;
+            color: var(--dark-pink);
+            line-height: 1.1;
+        }
+
+        .timer-label {
+            font-size: 0.72rem;
+            color: var(--text-light);
+        }
+
+        /* Кнопка под большой палец */
+        .btn-memories {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            max-width: 340px;
+            background: var(--dark-pink);
+            color: #fff;
+            text-decoration: none;
+            padding: 17px 24px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            box-shadow: 0 8px 25px rgba(173, 20, 87, 0.35);
+            margin-top: auto;
+            transition: transform 0.2s;
+        }
+
+        .btn-memories:active {
+            transform: scale(0.97);
+        }
+
+        /* Общие отступы секций */
+        .section-wrap {
+            padding: 36px 16px;
+            max-width: 540px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.05rem;
+            line-height: 1.15;
+            color: var(--dark-pink);
+            text-align: center;
+            margin-bottom: 18px;
+        }
+
+        /* Блок письма жене */
+        .letter-card {
+            background: var(--card-bg);
+            padding: 30px 22px;
+            border-radius: 26px;
+            box-shadow: 0 12px 30px rgba(244, 143, 177, 0.18);
+            border: 1px solid #fce4ec;
+            position: relative;
+        }
+
+        .letter-heart-top {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+
+        .letter-card p {
+            margin-bottom: 15px;
+            font-size: 0.96rem;
+            color: var(--text-main);
+        }
+
+        .letter-highlight {
+            background: #fff0f5;
+            border-left: 3px solid var(--dark-pink);
+            padding: 12px 14px;
+            border-radius: 0 12px 12px 0;
+            font-style: italic;
+            color: var(--dark-pink);
+            margin: 18px 0;
+            font-size: 0.95rem;
+        }
+
+        .letter-sign {
+            text-align: right;
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.48rem;
+            font-weight: 600;
+            color: var(--dark-pink);
+            margin-top: 20px;
+        }
+
+        /* Блок восхищения женой */
+        .admire-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .admire-item {
+            background: #fff;
+            padding: 16px 18px;
+            border-radius: 20px;
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            box-shadow: 0 6px 18px rgba(244, 143, 177, 0.12);
+            border: 1px solid #fce4ec;
+        }
+
+        .admire-icon {
+            font-size: 1.5rem;
+            background: var(--soft-pink);
+            min-width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .admire-text h3 {
+            font-size: 0.96rem;
+            color: var(--dark-pink);
+            margin-bottom: 3px;
+        }
+
+        .admire-text p {
+            font-size: 0.87rem;
+            color: var(--text-light);
+            line-height: 1.45;
+        }
+
+        /* Секретные конвертики для жены */
+        .notes-subtitle {
+            text-align: center;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-top: -10px;
+            margin-bottom: 18px;
+        }
+
+        .notes-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .note-envelope {
+            background: linear-gradient(135deg, #ffffff 0%, #fff0f5 100%);
+            border: 1.5px solid #f8bbd0;
+            border-radius: 18px;
+            padding: 16px 18px;
+            cursor: pointer;
+            transition: all 0.25s;
+            box-shadow: 0 5px 15px rgba(244, 143, 177, 0.14);
+        }
+
+        .note-envelope:active {
+            transform: scale(0.98);
+        }
+
+        .note-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            color: var(--dark-pink);
+            font-size: 0.95rem;
+        }
+
+        .note-body {
+            display: none;
+            margin-top: 12px;
+            padding-top: 12px;
+            border-top: 1px dashed #f48fb1;
+            font-size: 0.92rem;
+            color: var(--text-main);
+            line-height: 1.55;
+            animation: fadeIn 0.35s ease;
+        }
+
+        .note-envelope.opened .note-body {
+            display: block;
+        }
+
+        .note-envelope.opened .note-arrow {
+            transform: rotate(180deg);
+        }
+
+        .note-arrow {
+            transition: transform 0.25s;
+            font-size: 0.85rem;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-4px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Галерея */
+        .gallery-section {
+            padding: 25px 12px 50px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .gallery-header {
+            text-align: center;
+            margin-bottom: 22px;
+            padding: 0 8px;
+        }
+
+        .filter-buttons {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            background: #fff;
+            padding: 6px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(244, 143, 177, 0.15);
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-light);
+            padding: 10px 6px;
+            border-radius: 50px;
+            cursor: pointer;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 600;
+            transition: all 0.25s;
+        }
+
+        .filter-btn.active {
+            background: var(--primary-pink);
+            color: #fff;
+            box-shadow: 0 3px 10px rgba(244, 143, 177, 0.4);
+        }
+
+        /* Сетка 2 колонки */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+        }
+
+        .gallery-item {
+            position: relative;
+            border-radius: 16px;
+            overflow: hidden;
+            aspect-ratio: 1 / 1;
+            background: #fce4ec;
+            cursor: pointer;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .gallery-item:active {
+            transform: scale(0.98);
+        }
+
+        .gallery-item img, .gallery-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .video-badge {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            background: rgba(173, 20, 87, 0.85);
+            color: #fff;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.75rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.25);
+        }
+
+        .card-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(45, 20, 32, 0.84));
+            color: #fff;
+            padding: 22px 10px 8px;
+            font-size: 0.72rem;
+            line-height: 1.25;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Финальный сюрприз-кнопка */
+        .finale-box {
+            text-align: center;
+            background: linear-gradient(160deg, #ffeef2 0%, #f8bbd0 100%);
+            padding: 36px 20px;
+            border-radius: 28px;
+            margin: 10px 16px 40px;
+            box-shadow: 0 10px 25px rgba(173, 20, 87, 0.14);
+        }
+
+        .finale-box h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            color: var(--dark-pink);
+            margin-bottom: 10px;
+        }
+
+        .finale-box p {
+            font-size: 0.94rem;
+            margin-bottom: 20px;
+            color: var(--text-main);
+        }
+
+        .hug-btn {
+            background: var(--dark-pink);
+            color: #fff;
+            border: none;
+            padding: 16px 28px;
+            border-radius: 50px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(173, 20, 87, 0.35);
+            transition: transform 0.2s;
+        }
+
+        .hug-btn:active {
+            transform: scale(0.95);
+        }
+
+        .hug-reply {
+            display: none;
+            margin-top: 18px;
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.45rem;
+            font-weight: 700;
+            color: var(--dark-pink);
+            animation: fadeIn 0.5s ease;
+        }
+
+        /* Полноэкранный просмотр со свайпами */
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(20, 10, 15, 0.96);
+            z-index: 1000;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px;
+            touch-action: pan-y;
+        }
+
+        .lightbox.open {
+            display: flex;
+        }
+
+        .lightbox-top {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: #fff;
+            padding: 4px 6px;
+            z-index: 10;
+        }
+
+        .lightbox-counter {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        .lightbox-close {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: #fff;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .lightbox-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            max-height: 70vh;
+        }
+
+        .lightbox-content img, .lightbox-content video {
+            max-width: 100%;
+            max-height: 64vh;
+            border-radius: 14px;
+            object-fit: contain;
+        }
+
+        .lightbox-bottom {
+            width: 100%;
+            text-align: center;
+            padding-bottom: 10px;
+        }
+
+        .lightbox-caption {
+            color: #ffeef2;
+            font-family: 'Cormorant Garamond', serif;
+            font-style: italic;
+            font-size: 1.35rem;
+            line-height: 1.25;
+            margin-bottom: 14px;
+            padding: 0 10px;
+        }
+
+        .lightbox-nav {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.15);
+            border: none;
+            color: #fff;
+            padding: 10px 22px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 26px 16px;
+            background: var(--soft-pink);
+            color: var(--dark-pink);
+            font-size: 0.86rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="floating-hearts" id="heartsContainer"></div>
+
+    <!-- Главный экран -->
+    <header class="hero">
+        <div class="hero-top">
+            <div class="hero-badge">12.12.2024 • 19:40 — Наш главный день</div>
+            <h1>Спасибо тебе за дочь и за самое большое счастье в моей жизни!</h1>
+            <p>Любимая, два года назад ты совершила настоящее чудо — подарила нам нашу принцессу и сделала меня самым счастливым мужчиной на свете.</p>
+
+            <!-- Счетчик времени -->
+            <div class="timer-container">
+                <div class="timer-title">Нашему чуду уже ровно:</div>
+                <div class="timer-row-top">
+                    <div class="timer-box"><span class="timer-num" id="years">2</span><span class="timer-label">года</span></div>
+                    <div class="timer-box"><span class="timer-num" id="days">0</span><span class="timer-label">дней</span></div>
+                </div>
+                <div class="timer-row-bottom">
+                    <div class="timer-box"><span class="timer-num" id="hours">0</span><span class="timer-label">часов</span></div>
+                    <div class="timer-box"><span class="timer-num" id="minutes">0</span><span class="timer-label">минут</span></div>
+                    <div class="timer-box"><span class="timer-num" id="seconds">0</span><span class="timer-label">секунд</span></div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#letter" class="btn-memories">Прочитать письмо для тебя ↓</a>
+    </header>
+
+    <!-- Трогательное письмо жене -->
+    <section class="section-wrap" id="letter">
+        <div class="letter-card">
+            <div class="letter-heart-top">💌</div>
+            <h2 class="section-title">Моей самой любимой жене и невероятной маме</h2>
+            <p>Родная моя, сегодня нашей дочке исполняется два годика, но в первую очередь этот праздник — твой.</p>
+            <p>Я до сих пор с замиранием сердца вспоминаю 12 декабря 2024 года, 19:40. В ту секунду, когда на свет появилась наша малышка, моя жизнь разделилась на «до» и «после». И это «после» стало самым счастливым, осмысленным и теплым временем благодаря тебе.</p>
+            <div class="letter-highlight">
+                «Смотреть на то, как ты обнимаешь нашу дочь, как целуешь её перед сном и радуешься каждому её шагу — для меня самое большое счастье на земле».
+            </div>
+            <p>Я знаю, сколько сил, терпения, бессонных ночей и бесконечной нежности ты вкладываешь в нашу девочку каждый день. Ты стала для неё целой вселенной, её самым надежным берегом и лучшим примером любви.</p>
+            <p>Спасибо тебе за нашу дочь. Спасибо за то, что ты есть у меня. Я безумно горжусь тобой и люблю вас обеих больше самой жизни!</p>
+            <div class="letter-sign">Навеки твой любящий муж ❤️</div>
+        </div>
+    </section>
+
+    <!-- Причины восхищения -->
+    <section class="section-wrap">
+        <h2 class="section-title">За что я бесконечно благодарен тебе</h2>
+        <div class="admire-list">
+            <div class="admire-item">
+                <div class="admire-icon">🌸</div>
+                <div class="admire-text">
+                    <h3>За наше главное чудо</h3>
+                    <p>Ты подарила мне дочь — маленькую копию тебя, в которой я вижу твои глаза, твою доброту и твой свет.</p>
+                </div>
+            </div>
+            <div class="admire-item">
+                <div class="admire-icon">🤍</div>
+                <div class="admire-text">
+                    <h3>За твою невероятную нежность</h3>
+                    <p>В твоих руках успокаиваются любые слезы, а рядом с тобой в нашем доме всегда царит любовь и уют.</p>
+                </div>
+            </div>
+            <div class="admire-item">
+                <div class="admire-icon">✨</div>
+                <div class="admire-text">
+                    <h3>За твоё терпение и силу</h3>
+                    <p>Даже когда ты устаешь, ты находишь силы улыбаться ей, играть, учить новому и дарить ей весь мир.</p>
+                </div>
+            </div>
+            <div class="admire-item">
+                <div class="admire-icon">👑</div>
+                <div class="admire-text">
+                    <h3>За то, что ты остаешься самой прекрасной</h3>
+                    <p>Материнство сделало тебя ещё красивее и мудрее. Я влюбляюсь в тебя заново каждый день.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секретные конвертики -->
+    <section class="section-wrap">
+        <h2 class="section-title">Маленькие конвертики для тебя</h2>
+        <p class="notes-subtitle">Нажми на каждый, чтобы открыть моё послание 💕</p>
+        <div class="notes-grid">
+            <div class="note-envelope" onclick="this.classList.toggle('opened')">
+                <div class="note-header">
+                    <span>✉️ Открой, когда захочется улыбнуться</span>
+                    <span class="note-arrow">▼</span>
+                </div>
+                <div class="note-body">
+                    Просто знай: прямо сейчас есть два человека, для которых ты — самый главный и любимый человек во всей Вселенной. Мы с дочкой очень тебя любим!
+                </div>
+            </div>
+
+            <div class="note-envelope" onclick="this.classList.toggle('opened')">
+                <div class="note-header">
+                    <span>✉️ Открой, если вдруг почувствуешь усталость</span>
+                    <span class="note-arrow">▼</span>
+                </div>
+                <div class="note-body">
+                    Ты делаешь больше, чем возможно представить, и ты — идеальная мама для нашей малышки. Я всегда рядом, чтобы подставить плечо, обнять и дать тебе отдохнуть.
+                </div>
+            </div>
+
+            <div class="note-envelope" onclick="this.classList.toggle('opened')">
+                <div class="note-header">
+                    <span>✉️ О нашей дочке и о тебе</span>
+                    <span class="note-arrow">▼</span>
+                </div>
+                <div class="note-body">
+                    Когда я смотрю на нашу принцессу, я каждый раз мысленно говорю тебе «спасибо». Нет на свете подарка дороже, чем наша семья.
+                </div>
+            </div>
+
+            <div class="note-envelope" onclick="this.classList.toggle('opened')">
+                <div class="note-header">
+                    <span>✉️ Обещание тебе на годы вперёд</span>
+                    <span class="note-arrow">▼</span>
+                </div>
+                <div class="note-body">
+                    Я обещаю всегда беречь вас обеих, радоваться каждому вашему смеху, поддерживать тебя во всём и делать всё, чтобы вы были самыми счастливыми девочками на земле!
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея -->
+    <section class="gallery-section" id="memories">
+        <div class="gallery-header">
+            <h2 class="section-title">66 мгновений нашего счастья</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterGallery('all', this)">Все (66)</button>
+                <button class="filter-btn" onclick="filterGallery('photo', this)">Фото (42)</button>
+                <button class="filter-btn" onclick="filterGallery('video', this)">Видео (24)</button>
+            </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <!-- Финальный блок с сюрпризом -->
+    <section class="finale-box">
+        <h2>Моим самым родным девочкам</h2>
+        <p>Два года назад нас стало трое, и моё сердце стало в три раза больше.</p>
+        <button class="hug-btn" onclick="sendLoveBurst()">Нажми, чтобы получить мою любовь ❤️</button>
+        <div class="hug-reply" id="hugReply">
+            Я безумно счастлив, что именно ты — мама нашей дочки и моя жена! С праздником, родная! 💕
+        </div>
+    </section>
+
+    <!-- Полноэкранный просмотр -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-top">
+            <span class="lightbox-counter" id="lightboxCounter">1 / 66</span>
+            <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        </div>
+        <div class="lightbox-content" id="lightboxContent"></div>
+        <div class="lightbox-bottom">
+            <div class="lightbox-caption" id="lightboxCaption"></div>
+            <div class="lightbox-nav">
+                <button class="nav-btn" onclick="changeSlide(-1)">← Назад</button>
+                <button class="nav-btn" onclick="changeSlide(1)">Вперёд →</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Сделано с бесконечной любовью и благодарностью за нашу дочь 💕
+    </footer>
+
+    <script>
+        // 1. ТАЙМЕР (12.12.2024 19:40)
+        const birthDate = new Date(2024, 11, 12, 19, 40, 0);
+
+        function updateTimer() {
+            const now = new Date();
+            let years = now.getFullYear() - birthDate.getFullYear();
+            let lastBirthday = new Date(birthDate);
+            lastBirthday.setFullYear(birthDate.getFullYear() + years);
+
+            if (now < lastBirthday) {
+                years--;
+                lastBirthday.setFullYear(birthDate.getFullYear() + years);
+            }
+
+            const diff = now - lastBirthday;
+            document.getElementById('years').textContent = years;
+            document.getElementById('days').textContent = Math.floor(diff / (1000 * 60 * 60 * 24));
+            document.getElementById('hours').textContent = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            document.getElementById('minutes').textContent = Math.floor((diff / 1000 / 60) % 60);
+            document.getElementById('seconds').textContent = Math.floor((diff / 1000) % 60);
+        }
+        setInterval(updateTimer, 1000);
+        updateTimer();
+
+        // 2. АНИМАЦИЯ СЕРДЕЧЕК
+        const heartsContainer = document.getElementById('heartsContainer');
+        const heartIcons = ['💕', '❤️', '🌸', '✨', '💖'];
+
+        function spawnHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart-particle';
+            heart.textContent = heartIcons[Math.floor(Math.random() * heartIcons.length)];
+            heart.style.left = Math.random() * 94 + 'vw';
+            heart.style.animationDuration = (4 + Math.random() * 3) + 's';
+            heart.style.fontSize = (14 + Math.random() * 14) + 'px';
+            heartsContainer.appendChild(heart);
+            setTimeout(() => heart.remove(), 7000);
+        }
+
+        // Легкие сердечки при входе
+        for (let i = 0; i < 8; i++) {
+            setTimeout(spawnHeart, i * 450);
+        }
+
+        // Салют из сердечек при нажатии кнопки внизу
+        function sendLoveBurst() {
+            document.getElementById('hugReply').style.display = 'block';
+            for (let i = 0; i < 28; i++) {
+                setTimeout(spawnHeart, i * 90);
+            }
+        }
+
+        // 3. МИЛЫЕ ПОДПИСИ К 42 ФОТО И 24 ВИДЕО
+        const photoCaptions = [
+            "Начало нашего самого большого счастья 💕",
+            "Две мои самые любимые девочки на свете",
+            "Мамина нежность в каждом прикосновении",
+            "Маленькое чудо, изменившее нашу жизнь",
+            "Самая сладкая улыбка для мамы ✨",
+            "Ты — лучшая мама, о которой можно мечтать",
+            "Наши теплые семейные мгновения",
+            "Маленькие ручки, в которых вся наша любовь",
+            "Счастье выглядит именно так ❤️",
+            "Каждый день с вами — как маленький праздник",
+            "Взгляд, полный бесконечной любви",
+            "Наша маленькая принцесса растет не по дням 🌸",
+            "Спасибо тебе за каждую бессонную ночь и улыбку",
+            "Самые уютные объятия на свете",
+            "Мое сердце навсегда в ваших руках",
+            "Столько нежности в одном кадре ✨",
+            "Наши счастливые прогулки",
+            "Два года безусловной любви и тепла",
+            "Твоя забота творит настоящие чудеса",
+            "Самая красивая мама и самая сладкая дочка 💕",
+            "Момент, который хочется сохранить навсегда",
+            "Вы — мое главное вдохновение",
+            "Смех, от которого становится теплее на душе",
+            "Как же быстро летит время рядом с вами...",
+            "Наша маленькая копия большого счастья 🎀",
+            "Люблю вас больше жизни!",
+            "Твои глаза светятся счастьем — и это главное",
+            "Самые дорогие сердцу воспоминания",
+            "Вместе мы — настоящая семья ❤️",
+            "Маленькие ножки, которые так уверенно топают",
+            "Твоя любовь — её главный оберег 🌷",
+            "Каждый снимок полон нашей нежности",
+            "Лучшие моменты — когда мы все рядом",
+            "Наша маленькая радость и солнышко ☀️",
+            "Ты делаешь каждый наш день особенным",
+            "Нежность, которую невозможно описать словами",
+            "Маленькие открытия большого мира ✨",
+            "Два года, пролетевшие как один счастливый миг",
+            "Спасибо за тепло, которое ты даришь нашей семье",
+            "Мои самые главные девочки ❤️",
+            "Горжусь тобой и бесконечно люблю!",
+            "С днем рождения нашей малышки, родная! 🎉"
+        ];
+
+        const videoCaptions = [
+            "Живые эмоции, которые греют душу 💕",
+            "Самый звонкий и счастливый смех на свете",
+            "Маленькие шаги к большим открытиям ✨",
+            "Сколько радости в каждом движении!",
+            "Любимые моменты, которые хочется пересматривать",
+            "Мамина радость и папина гордость ❤️",
+            "Наша маленькая непоседа в деле",
+            "Тепло ваших улыбок в этом видео",
+            "Самые искренние эмоции нашей принцессы 🌸",
+            "Спасибо тебе за это маленькое чудо",
+            "Кадры, наполненные любовью и нежностью",
+            "Каждый день новое умение и новая улыбка",
+            "Мое любимое кино — наша жизнь с вами 🎬",
+            "Счастье в чистом виде!",
+            "Как же здорово наблюдать, как она растет",
+            "Самые нежные объятия для лучшей мамы 💕",
+            "Эти моменты бесценны",
+            "Наша маленькая звездочка ✨",
+            "Столько жизни и радости в этих глазах",
+            "Любимые игры и заливистый смех 🎀",
+            "Моменты, от которых на глазах слезы счастья",
+            "Два года волшебства в одном видео",
+            "Спасибо за каждую секунду этого счастья ❤️",
+            "Я самый счастливый муж и папа! 💕"
+        ];
+
+        const mediaItems = [];
+        for (let i = 1; i <= 42; i++) {
+            mediaItems.push({
+                type: 'photo',
+                src: `photos/${i}.jpg`,
+                caption: photoCaptions[i - 1] || `Счастливый момент #${i} 💕`
+            });
+        }
+        for (let i = 1; i <= 24; i++) {
+            mediaItems.push({
+                type: 'video',
+                src: `videos/${i}.mp4`,
+                caption: videoCaptions[i - 1] || `Наше видео #${i} ✨`
+            });
+        }
+        mediaItems.sort((a, b) => a.src.localeCompare(b.src, undefined, {numeric: true}));
+
+        let currentList = [...mediaItems];
+        let currentIndex = 0;
+
+        // 4. ОТРИСОВКА ГАЛЕРЕИ
+        const galleryGrid = document.getElementById('galleryGrid');
+
+        function renderGallery(filter = 'all') {
+            galleryGrid.innerHTML = '';
+            currentList = filter === 'all' ? mediaItems : mediaItems.filter(item => item.type === filter);
+
+            currentList.forEach((item, index) => {
+                const card = document.createElement('div');
+                card.className = 'gallery-item';
+                card.onclick = () => openLightbox(index);
+
+                if (item.type === 'photo') {
+                    card.innerHTML = `
+                        <img src="${item.src}" alt="" loading="lazy">
+                        <div class="card-caption">${item.caption}</div>
+                    `;
+                } else {
+                    card.innerHTML = `
+                        <video src="${item.src}#t=0.5" preload="metadata" muted playsinline></video>
+                        <div class="video-badge">▶</div>
+                        <div class="card-caption">${item.caption}</div>
+                    `;
+                }
+                galleryGrid.appendChild(card);
+            });
+        }
+
+        function filterGallery(type, btn) {
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            renderGallery(type);
+        }
+
+        // 5. ПОЛНОЭКРАННЫЙ ПРОСМОТР И СВАЙПЫ
+        function openLightbox(index) {
+            currentIndex = index;
+            updateLightbox();
+            document.getElementById('lightbox').classList.add('open');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function updateLightbox() {
+            const item = currentList[currentIndex];
+            const content = document.getElementById('lightboxContent');
+            document.getElementById('lightboxCounter').textContent = `${currentIndex + 1} / ${currentList.length}`;
+            document.getElementById('lightboxCaption').textContent = item.caption;
+
+            if (item.type === 'photo') {
+                content.innerHTML = `<img src="${item.src}" alt="">`;
+            } else {
+                content.innerHTML = `<video src="${item.src}" controls autoplay playsinline></video>`;
+            }
+        }
+
+        function changeSlide(step) {
+            currentIndex = (currentIndex + step + currentList.length) % currentList.length;
+            updateLightbox();
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('open');
+            document.getElementById('lightboxContent').innerHTML = '';
+            document.body.style.overflow = '';
+        }
+
+        let touchStartX = 0;
+        const lightboxEl = document.getElementById('lightbox');
+
+        lightboxEl.addEventListener('touchstart', e => {
+            touchStartX = e.changedTouches[0].screenX;
+        }, {passive: true});
+
+        lightboxEl.addEventListener('touchend', e => {
+            const touchEndX = e.changedTouches[0].screenX;
+            const diff = touchStartX - touchEndX;
+            if (Math.abs(diff) > 50) {
+                changeSlide(diff > 0 ? 1 : -1);
+            }
+        }, {passive: true});
+
+        renderGallery();
+    </script>
+</body>
+            </html>
